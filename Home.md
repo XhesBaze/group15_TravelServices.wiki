@@ -1,0 +1,13 @@
+# Welcome to the group13_TravelServices wiki!
+## First entry,4th April 2023
+During this week, our group has done the following actions:
+* Decided on a topic for our project and its functionalities.
+* Created the repository for our project.
+* Created personal branches for each member of the group.
+* Learned how to use Git and GitHub properly.
+* Personal duties related to the project were assigned to each member.
+
+> Xhesi will be handling the preface and the introduction. <br>
+> Xhesi and Antea will be handling Software Architecture and Indexes. <br>
+> Iglis and Alesia will be handling Software Models. <br>
+> Tea and Kevin will be handling User Requirements Definition and Specification. <br>
