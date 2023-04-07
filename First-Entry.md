@@ -9,8 +9,8 @@ During this week, our group has done the following actions:
 * Personal duties related to the project were assigned to each member.
 
 > Xhesi will be handling the preface and the introduction. <br>
-> Xhesi and Antea will be handling Software Architecture and Indexes. <br>
-> Iglis and Alesia will be handling Software Models. <br>
-> Tea and Kevin will be handling User Requirements Definition and Specification. <br>
+> Xhesi and Antea will be handling Software Design and Indexes. <br>
+> Iglis and Alesia will be handling User Requirements Definition. <br>
+> Tea and Kevin will be handling User Requirements Specifications. <br>
 
 We held one meeting in person, where all the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
