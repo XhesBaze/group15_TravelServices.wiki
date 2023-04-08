@@ -1,1 +1,0 @@
-During this week, I started the documentation of our software. I did the preface, a general overview of the software, and a more in-depth description of it and who it will target. I added information like the product introduction, the possible constraints, our assumptions, and more.
