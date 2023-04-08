@@ -1,4 +1,5 @@
 # Welcome to the group13_TravelServices wiki!
+##General wiki
 ## First entry,4th April 2023
 During this week, our group has done the following actions:
 * Decided on a topic for our project and its functionalities.
