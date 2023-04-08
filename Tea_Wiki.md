@@ -1,0 +1,1 @@
+Welcome to Tea's wiki!
