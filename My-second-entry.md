@@ -1,0 +1,1 @@
+This week I dealt with assigning each member a specific type of diagram they would be creating. I created activity diagrams for the agents and administrators of our software. After thoroughly searching and looking at various examples, I took into consideration every possible action these actors could make and translated that into diagrams.
