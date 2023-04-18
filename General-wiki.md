@@ -14,3 +14,16 @@ During this week, our group has done the following actions:
 > Tea and Kevin will be handling User Requirements Specifications. <br>
 
 We held one meeting in person, where all the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
+
+## Second entry,17th April 2023
+During this week, our group has done the following actions:
+* Added more functionalities to our software.
+* Assigned new tasks.
+* Created diagrams for each actor.
+* Personal duties related to the project were assigned to each member.
+
+> Xhesi and Antea will be creating activity diagrams. <br>
+> Iglis and Alesia will be creating use case diagrams. <br>
+> Tea and Kevin will be creating state diagrams. <br>
+
+We held one meeting in person, where all the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
