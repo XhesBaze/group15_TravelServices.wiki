@@ -20,7 +20,7 @@ During this week, our group has done the following actions:
 * Added more functionalities to our software.
 * Assigned new tasks.
 * Created diagrams for each actor.
-* Personal duties related to the project were assigned to each member.
+
 
 > Xhesi and Antea will be creating activity diagrams. <br>
 > Iglis and Alesia will be creating use case diagrams. <br>
