@@ -1,1 +1,0 @@
-In the first week the team leader assigned me to work with Use Case Diagrams. I have designed them and add some specific features that every user in our application has.
