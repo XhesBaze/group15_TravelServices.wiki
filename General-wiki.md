@@ -27,3 +27,16 @@ During this week, our group has done the following actions:
 > Tea and Kevin will be creating state diagrams. <br>
 
 We held one meeting in person, where all the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
+
+##Third entry, 03 May 2023
+Up until now, we have done the following tasks:
+* Finished creating the needed diagrams
+* Started writing the needed requirements
+
+<br>
+The assigned tasks for this part of the project:
+> Xhesi and Antea will be writing non-functional requirements. <br>
+> Iglis and Alesia will be writing domain requirements. <br>
+> Tea and Kevin will be writing functional requirements. <br>
+
+We held one meeting in person, where all the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
