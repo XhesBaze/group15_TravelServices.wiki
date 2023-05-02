@@ -28,7 +28,7 @@ During this week, our group has done the following actions:
 
 We held one meeting in person, where all the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
 
-##Third entry, 03 May 2023
+## Third entry, 03 May 2023
 Up until now, we have done the following tasks:
 * Finished creating the needed diagrams
 * Started writing the needed requirements
