@@ -3,3 +3,6 @@ During this week, I started the documentation of our software. I did the preface
 
 ## My second entry
 This week I dealt with assigning each member a specific type of diagram they would be creating. I created activity diagrams for the agents and administrators of our software. After thoroughly searching and looking at various examples, I took into consideration every possible action these actors could make and translated that into diagrams.
+
+## My third entry
+This week, I finalized my diagrams. I dealt with Activity Diagrams, and added some more than the previous time. I have started writing some non-functional requirements, as I will be dealing with these type of requirements for this phase of the project.
