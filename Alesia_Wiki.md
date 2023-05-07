@@ -3,3 +3,9 @@ Welcome to Alesia's wiki!
 ## My first entry
 During my first week of work, I focused on working with Use Case diagrams and enhancing the functionalities of the application's users. Specifically, I created use case diagrams for the customer and also designed a comprehensive use case that encompassed all three users of the application: agent, administrator, and customer. To accomplish this, I researched various examples and project templates before adding unique functionalities tailored to each user.
 
+##My second entry 
+
+During my second week of work, I successfully concluded the use case diagrams that were assigned to me, and furthermore, I added new functionalities, particularly to the general use case. Additionally, I began working with the use case extended tables.
+
+##My third entry 
+Throughout this week, I have consistently focused on working with use case extended tables, specifically in relation to the agent and administrator use case extended tables. I meticulously went through each functionality of the users and incorporated them into the tables, providing additional details by explaining each functionality.
