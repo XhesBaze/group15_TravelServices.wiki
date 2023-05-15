@@ -40,3 +40,15 @@ The assigned tasks for this part of the project:
 > Tea and Kevin will be writing functional requirements. <br>
 
 We held one meeting in person, where all the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
+
+## Fourth entry, 15 May 2023
+Up until now, we have done the following tasks:
+* Finalized the needed diagrams
+* Finishing the user requirements
+<br>
+The assigned duties for this part of our project were mentioned above. At this point in time, we are almost done with writing the user requirements. The tasks that were completed this week were:
+> Xhesi and Antea are finishing up with the non-functional requirements. <br>
+> Iglis and Alesia are finishing up with the domain requirements. <br>
+> Tea and Kevin are finishing up with the functional requirements. <br>
+<br>
+We have held two meetings in person during this time, where all the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
