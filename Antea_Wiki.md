@@ -2,3 +2,13 @@ Welcome to Antea's wiki!
 
 ## My first entry. 
 This week i have created and added User Activity Diagrams. After looking on the internet and seeing what these diagrams are, I adapted our software actors’ functionalities in that format.
+
+
+## My second entry
+I created activity diagrams for the users of our software. I looked into each action the users could make and translated that into diagrams.
+
+## My third entry
+This week, I finalized my diagrams. I also added some more activity diagrams and started writing some non-functional requirements.
+
+## My fourth entry
+This week i finalized my diagrams and finished the non-functional requirements. 
