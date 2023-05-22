@@ -9,3 +9,9 @@ During my second week of work, I successfully concluded the use case diagrams th
 
 ## My third entry 
 Throughout this week, I have consistently focused on working with use case extended tables, specifically in relation to the agent and administrator use case extended tables. I meticulously went through each functionality of the users and incorporated them into the tables, providing additional details by explaining each functionality.
+
+## My fourth entry
+During the course of this week, I successfully completed the task of working on domain requirements, as well as diligently producing all the assigned diagrams as directed by the team leader.
+
+## My fifth entry 
+Throughout the duration of this week, my colleague and I have been engaged in the task of developing class diagrams. Consequently, we made a collective decision to create a comprehensive class diagram that encompasses all classes, entities, interfaces, and boundaries. In addition, we have opted to work on separate diagrams, or expanded diagrams, which provide a more detailed representation of individual classes along with their associated entities, interfaces, or boundaries.
