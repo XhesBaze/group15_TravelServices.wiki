@@ -9,3 +9,6 @@ This week, I finalized my diagrams. I dealt with Activity Diagrams and added som
 
 ## My fourth entry
 During this week, I had to finalize my Activity Diagrams. I finalized the diagrams and I am finishing the non-functional user requirements. After taking into consideration all the possible scenarios and user actions, I believe that I have completed my part of the non-functional requirements completely. However, I will be looking for possible things to add during the next week.
+
+## My fifth entry
+During this week, I was in charge of designing a part of the sequence diagrams. I created half of them, a total of 10 diagrams. I handled sequence diagrams for all user levels: agents, customers and administrators. I, also added some more activity diagrams that I found were fundamental for the documentation of our project. I will be finishing nonfunctional requirements for the following week.
