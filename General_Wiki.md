@@ -52,3 +52,16 @@ The assigned duties for this part of our project were mentioned above. At this p
 > Tea and Kevin are finishing up with the functional requirements. <br>
 <br>
 We have held two meetings in person during this time, where all the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
+
+## Fifth entry, 22 May 2023
+At this phase of the project, our group has done the following:
+* Finished the first part of the documentation
+* Finished writing the majority of the requirements
+* Completed the design of all the required diagrams.
+<br>
+The assigned duties for this part of our project were mentioned above. During this week, we continued designing some more diagrams. What each member did were:
+> Xhesi and Antea designed sequence diagrams. <br>
+> Iglis and Alesia designed class diagrams. <br>
+> Tea and Kevin designed communication diagrams. <br>
+<br>
+We held one meeting in person, since what was required from us was really clear. All the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
