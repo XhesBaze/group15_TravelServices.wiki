@@ -33,8 +33,6 @@ Up until now, we have done the following tasks:
 * Finished creating the needed diagrams
 * Started writing the needed requirements
 
-<br>
-The assigned tasks for this part of the project: <br>
 > Xhesi and Antea will be writing non-functional requirements. <br>
 > Iglis and Alesia will be writing domain requirements. <br>
 > Tea and Kevin will be writing functional requirements. <br>
@@ -45,8 +43,8 @@ We held one meeting in person, where all the members were present and agreed on 
 Up until now, we have done the following tasks:
 * Finalized the needed diagrams
 * Finishing the user requirements
-<br>
-The assigned duties for this part of our project were mentioned above. At this point in time, we are almost done with writing the user requirements. The tasks that were completed this week were: <br>
+
+
 > Xhesi and Antea are finishing up with the non-functional requirements. <br>
 > Iglis and Alesia are finishing up with the domain requirements. <br>
 > Tea and Kevin are finishing up with the functional requirements. <br>
@@ -58,11 +56,12 @@ At this phase of the project, our group has done the following:
 * Finished the first part of the documentation
 * Finished writing the majority of the requirements
 * Completed the design of all the required diagrams.
-<br>
-The assigned duties for this part of our project were mentioned above. During this week, we continued designing some more diagrams. What each member did were: <br>
+
+
 > Xhesi and Antea designed sequence diagrams. <br>
 > Iglis and Alesia designed class diagrams. <br>
 > Tea and Kevin designed communication diagrams. <br>
+
 <br>
 We held one meeting in person, since what was required from us was really clear. All the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
 
@@ -71,11 +70,10 @@ At this phase of the project, our group has done the following:
 * Finalized the diagrams
 * Finished writing the requirements
 * Completed the documentation
-<br>
-The assigned duties for this part of our project were mentioned above. During this week, we continued designing some more diagrams and perfecting our documentation. What each member did were:
+
 > Xhesi and Antea designed sequence diagrams and design patterns. <br>
 > Iglis and Alesia designed class diagrams and the ER diagram. <br>
 > Tea and Kevin designed communication,BPMN and DF diagrams. <br>
 > Xhesi finalized the documentation. <br>
-<br>
+
 We held one meeting in person, to discuss the final touches of the project. At this particular moment, the documentation has been perfected and submitted. The project is done.
