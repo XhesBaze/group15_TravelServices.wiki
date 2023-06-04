@@ -15,3 +15,6 @@ During the course of this week, I successfully completed the task of working on 
 
 ## My fifth entry 
 Throughout the duration of this week, my colleague and I have been engaged in the task of developing class diagrams. Consequently, we made a collective decision to create a comprehensive class diagram that encompasses all classes, entities, interfaces, and boundaries. In addition, we have opted to work on separate diagrams, or expanded diagrams, which provide a more detailed representation of individual classes along with their associated entities, interfaces, or boundaries.
+
+## My sixth entry 
+During this last week I re-check all the diagrams and made some changes to the class diagram. Also we have to design the ER diagram and so after working with it , upload it and so every task is done. 
