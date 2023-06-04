@@ -12,3 +12,9 @@ During this week, I had to finalize my Activity Diagrams. I finalized the diagra
 
 ## My fifth entry
 During this week, I was in charge of designing a part of the sequence diagrams. I created half of them, a total of 10 diagrams. I handled sequence diagrams for all user levels: agents, customers and administrators. I, also added some more activity diagrams that I found were fundamental for the documentation of our project. I will be finishing nonfunctional requirements for the following week.
+
+## My sixth entry
+During this week, I made some essential changes to the sequence diagrams, as instructed by our professor. I created them based on the Class Diagram, which was earlier created.
+
+## My seventh entry
+During this week, I needed to make some changes to the diagrams again. After finalizing the diagrams, I was in charge of the 5th section, meaning Design Patterns. I added 5 design patterns that we have used to the documentation and finally, our project is finalized.
