@@ -12,3 +12,6 @@ This week, I finalized my diagrams. I also added some more activity diagrams and
 
 ## My fourth entry
 This week i finalized my diagrams and finished the non-functional requirements. 
+
+## My fifth entry
+I designed some of the sequence diagrams for agents, clients and administrators throughout this week. I also created a few more activity diagrams for our project's documentation and am working to complete the following week's nonfunctional requirements.
