@@ -65,3 +65,17 @@ The assigned duties for this part of our project were mentioned above. During th
 > Tea and Kevin designed communication diagrams. <br>
 <br>
 We held one meeting in person, since what was required from us was really clear. All the members were present and agreed on the mentioned decisions. Upon further instructions, we will continue to update our project.
+
+## Sixth entry, 04 June 2023
+At this phase of the project, our group has done the following:
+* Finalized the diagrams
+* Finished writing the requirements
+* Completed the documentation
+<br>
+The assigned duties for this part of our project were mentioned above. During this week, we continued designing some more diagrams and perfecting our documentation. What each member did were:
+> Xhesi and Antea designed sequence diagrams and design patterns. <br>
+> Iglis and Alesia designed class diagrams and the ER diagram. <br>
+> Tea and Kevin designed communication,BPMN and DF diagrams. <br>
+> Xhesi finalized the documentation. <br>
+<br>
+We held one meeting in person, to discuss the final touches of the project. At this particular moment, the documentation has been perfected and submitted. The project is done.
