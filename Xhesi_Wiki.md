@@ -17,4 +17,4 @@ During this week, I was in charge of designing a part of the sequence diagrams. 
 During this week, I made some essential changes to the sequence diagrams, as instructed by our professor. I created them based on the Class Diagram, which was earlier created.
 
 ## My seventh entry
-During this week, I needed to make some changes to the diagrams again. After finalizing the diagrams, I was in charge of the 5th section, meaning Design Patterns. I added 5 design patterns that we have used to the documentation and finally, our project is finalized.
+During this week, I needed to make some changes to the diagrams again. After finalizing the diagrams, I was in charge of the 5th section, meaning Design Patterns. I added a couple of design patterns that we have used to the documentation and finally, our project is finalized.
