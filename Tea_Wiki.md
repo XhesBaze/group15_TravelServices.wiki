@@ -9,3 +9,7 @@ This week, I finalized my diagrams. I added more state diagrams and fixed some o
 During this week, I had to finalize my diagrams for the last time. I finished the functional user requirements. I believe that I have covered everything about them but if in the future we might need to add more I will. For now, the functional requirements are finished.
 ## My fifth entry
 This week, I had to do communication diagrams. My work was to take half of the sequence diagrams and convert them into communication diagrams, the other half is done by Kevin Llaca. If there will be more in the future I will make sure to add them.
+## My sixth entry
+During this week, I made some changes nd added new communication diagrams. I created them based on the new sequence diagrams that the other members of the group created.
+## My seventh entry
+During this week I was in charge of creating the BPMN diagrams. I made sure to create them as detailed as possible and for each user.
